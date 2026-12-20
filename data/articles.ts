@@ -68,6 +68,55 @@ const PLANO_DIRETOR_SERRA_AZUL_SLUG =
 
 const articleList: Article[] = [
   {
+    slug: "vinhedo-diante-da-proxima-decada-desenvolver-com-estrategia",
+    title: "Vinhedo diante da próxima década: desenvolver com estratégia",
+    description:
+      "A Reforma Tributária, o Distrito Turístico Serra Azul, a volta do trem de passageiros e a vocação tecnológica: as oportunidades que Vinhedo tem diante de si — e por que o tempo de planejar é agora.",
+    category: "Desenvolvimento",
+    publishedAt: "2026-12",
+    author: {
+      name: "Jaime Cruz",
+      credentials: [
+        "Formado em Filosofia pela PUC-Campinas",
+        "Foi vereador por três mandatos, presidente da Câmara Municipal, vice-prefeito e prefeito de Vinhedo",
+      ],
+    },
+    blocks: [
+      {
+        type: "paragraph",
+        content:
+          "Vinhedo ocupa um lugar de destaque na economia paulista. Com PIB per capita de R$ 192 mil, a cidade está estrategicamente posicionada entre Campinas, Viracopos e a capital, às margens da Anhanguera e da Bandeirantes. A indústria responde por 44,4% dos empregos formais, e a cidade é a 3ª colocada do Estado em bem-estar estrutural. Somos uma peça importante da Região Metropolitana de Campinas e, ao mesmo tempo, uma cidade acolhedora, que nasceu da uva e dos imigrantes italianos.",
+      },
+      {
+        type: "paragraph",
+        content:
+          "Justamente por ter dado certo, Vinhedo precisa olhar com atenção para a próxima década. A Reforma Tributária vai mudar, literalmente, a forma como os municípios se sustentam. Entre 2029 e 2033, o ICMS e o ISS, que hoje somam quase metade da nossa receita, serão substituídos pelo IBS, arrecadado onde as pessoas consomem, e não mais onde se produz. Para uma cidade forte na indústria e na logística, é um chamado ao planejamento. A segurança financeira que garante escolas, saúde e serviços de qualidade precisa ser cuidada desde já.",
+      },
+      {
+        type: "paragraph",
+        content:
+          "É aqui que o turismo se torna estratégia. O Distrito Turístico Serra Azul, onde está o Parque Hopi Hari, coloca Vinhedo no coração de um dos maiores polos de entretenimento do país. Cada família que vem se divertir, se hospedar e almoçar aqui gera desenvolvimento dentro da cidade. É preciso estruturar essa vocação, com hotelaria, serviços e regras urbanísticas claras.",
+      },
+      {
+        type: "paragraph",
+        content:
+          "E há uma notícia esperada há anos: o trem de passageiros vai parar em Vinhedo. É, literalmente, o desenvolvimento chegando à nossa porta. O desafio é grande, porque temos praticamente um veículo por habitante. A nova estação precisa estar integrada ao transporte coletivo, às ciclovias e ao planejamento urbano, para que o morador deixe o carro em casa e o visitante chegue com facilidade. Quem tem mais idade lembra do tempo em que o trem fazia parte da vida da cidade; agora ele volta como sinal de um novo tempo.",
+      },
+      {
+        type: "paragraph",
+        content:
+          "Tudo isso com sustentabilidade, preservando nossas áreas verdes e nascentes, e com o olhar voltado para a tecnologia. No coração de um dos maiores ecossistemas de inovação da América Latina, Vinhedo tem todas as condições para se tornar um polo tecnológico, atraindo empresas de inovação, centros de pesquisa e jovens talentos.",
+      },
+      {
+        type: "paragraph",
+        content: [
+          "As oportunidades estão diante de nós, e o tempo de planejar é agora. ",
+          { text: "Vamos ao trabalho.", bold: true },
+        ],
+      },
+    ],
+  },
+  {
     slug: DECRETO_SERRA_AZUL_SLUG,
     title:
       "Prefeitura de Vinhedo reconhece por decreto a vocação turística do Serra Azul",
